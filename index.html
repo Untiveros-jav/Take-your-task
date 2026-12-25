@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <div>
+            <h1>Mis tareas</h1>
+        </div>
+        <div>
+            <nav>
+                <ul>
+                    <li><a href="http://example.com">Inicio</a></li>
+                    <li><a href="http://example.com">Blog</a></li>
+                    <li><a href="http://example.com">Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <section>
+        <div>
+            <div>
+                Mis tareas también son importantes!!!
+            </div>
+            <div>
+                <img src="https://cdn-images.welcometothejungle.com/qut7lE7kWSlOcN-YsqLY_4BgVCzQdeW33z-PLY0o500/rs:auto:980/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9hcnRpY2xlL2ltYWdlLzE0NTUvMTU4NDYxL2xpc3RhLXRhcmVhcy5qcGc" alt="Imagen de tareas">
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div>
+            <div>
+                <h2>Tareas Pendientes</h2>
+                <p>Si tienes tareas pendientes, no las dejes para mañana.</p>
+            </div>
+            <div>
+                <form id="task-form">
+                    <label for="task">Nueva tarea:</label>
+                    <input type="text" id="task" name="task" required>
+                    <button type="submit">Agregar tarea</button>
+                </form>
+            </div>
+        </div>
+        <div>
+            <h2>Lista de Tareas</h2>
+            <div id="filters">
+                <button type="button" data-filter="all">Todas</button>
+                <button type="button" data-filter="pending">Pendientes</button>
+                <button type="button" data-filter="done">Completadas</button>
+            </div>
+            <p id="counter"></p>
+            <ul id="task-list">
+                <!-- Las tareas se agregarán aquí dinámicamente -->
+            </ul>
+        </div>
+    </main>
+    
+    <footer>
+        <div>
+            <p>&copy; 2024 Mis tareas. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
